@@ -1,5 +1,10 @@
 [
   {
+    "tag": "GE-Proton11-15",
+    "date": "2026-11-29",
+    "hash": "sha256-JB9T6eHdrsDPg91IoAdQ9OHpRzGLRj/rSwBkUOF5miw="
+  },
+  {
     "tag": "GE-Proton11-14",
     "date": "2026-11-23",
     "hash": "sha256-Bru3l0AqrvDl+XYC1dYhmy5XqKP49yFjWVJwZzel60Q="
