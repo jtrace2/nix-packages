@@ -23,14 +23,14 @@
 
 python3Packages.buildPythonApplication (finalAttrs: {
   pname = "faugus-launcher";
-  version = "2.6.6";
+  version = "2.7.0";
   pyproject = false;
 
   src = fetchFromGitHub {
     owner = "Faugus";
     repo = "faugus-launcher";
     tag = finalAttrs.version;
-    hash = "sha256-nOlDv4WB3d+ZQPojCzRbCOijxFWH8ZBi2C46HzMxLN8=";
+    hash = "sha256-M0fmHeVCeQsIHjaaeH2PXPV7r2PR0cSljUxrxoH2/CQ=";
   };
 
   nativeBuildInputs = [
